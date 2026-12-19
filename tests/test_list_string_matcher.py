@@ -9,17 +9,6 @@ import pytest
 from godslayer.list_string_matcher import ListStringMatcher
 from tests.testlibraries.instance_resource import InstanceResource
 
-HEADER_GOLD_POINT_CARD_PLUS_1 = [
-    "ゴールドポイントカードプラス ユーザー　様",
-    "****-****-****-*456",
-    "ゴールドポイントカードプラス",
-]
-HEADER_GOLD_POINT_CARD_PLUS_2 = [
-    "ゴールドポイントカードプラス ユーザー　様",
-    "1234-5678-9012-3***",
-    "ゴールドポイントカードプラス",
-]
-
 
 class TestListStringMatcher:
     """Tests for Row Pattern Matcher."""
@@ -45,8 +34,16 @@ class TestListStringMatcher:
                 ],
                 False,
             ),
-            (InstanceResource.REGEX_HEADER_GOLD_POINT_CARD_PLUS, HEADER_GOLD_POINT_CARD_PLUS_1, True),
-            (InstanceResource.REGEX_HEADER_GOLD_POINT_CARD_PLUS, HEADER_GOLD_POINT_CARD_PLUS_2, True),
+            (
+                InstanceResource.REGEX_HEADER_GOLD_POINT_CARD_PLUS,
+                ["ゴールドポイントカードプラス ユーザー　様", "****-****-****-*456", "ゴールドポイントカードプラス"],
+                True,
+            ),
+            (
+                InstanceResource.REGEX_HEADER_GOLD_POINT_CARD_PLUS,
+                ["ゴールドポイントカードプラス ユーザー　様", "1234-5678-9012-3***", "ゴールドポイントカードプラス"],
+                True,
+            ),
             (
                 InstanceResource.REGEX_HEADER_GOLD_POINT_CARD_PLUS,
                 ["ゴールドポイントカードプラス ユーザー　様", "****-****-****-*abc", "ゴールドポイントカードプラス"],

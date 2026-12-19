@@ -14,7 +14,7 @@ class ListStringMatcher:
 
     @staticmethod
     def is_matched(list_pattern: list[str], list_column: list[str]) -> bool:
-        """Returns whether all column is same or match with pattern or not."""
+        """Return whether all column is same or match with pattern or not."""
         if len(list_pattern) != len(list_column):
             return False
         return ListStringMatcher._is_matched(list_pattern, list_column)
