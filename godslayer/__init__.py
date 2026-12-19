@@ -12,7 +12,7 @@ from godslayer.list_string_matcher import *  # noqa: F403
 from godslayer.reader_operator_factory import *  # noqa: F403
 
 __email__ = "yuk.hik.future@gmail.com"
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 
 __all__: list[str] = []
 # pylint: disable=undefined-variable
