@@ -15,7 +15,7 @@ class LineCounter:
     def count(path_to_file: Path, encoding: str = "utf-8") -> int:
         # noinspection LongLine
         # pylint:disable=line-too-long
-        """Counts number of line.
+        """Count number of line.
 
         Count starts with 1.
         If content of file ends with line separator, next line is out of count.

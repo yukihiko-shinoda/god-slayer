@@ -43,7 +43,7 @@ class ReaderOperatorFactory:
         self.encoding = encoding
 
     def create(self) -> ReaderOperator:
-        """Creates ReaderOperator."""
+        """Create ReaderOperator."""
         header_skipper: HeaderSkipper | None = None if self.header is None else HeaderSkipper(self.header)
         if self.footer is not None:
             index_last_line = LastLineDetector.detect_index(self.path_to_file, self.footer, self.encoding)

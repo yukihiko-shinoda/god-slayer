@@ -27,7 +27,7 @@ class GodSlayerChecker:
 
     @staticmethod
     def assert_god_slayer(god_slayer: GodSlayer, expected_index_start: int, expected: list[list[str]]) -> None:
-        """Checks GodSlayer."""
+        """Check GodSlayer."""
         god_slayer_check_state = GodSlayerCheckState(iter(god_slayer))
         # Order of argument for zip() is important.
         # First argument should be "expected"
